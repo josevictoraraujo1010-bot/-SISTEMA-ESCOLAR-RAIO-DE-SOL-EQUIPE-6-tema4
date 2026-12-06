@@ -2,7 +2,7 @@ programa {
 inteiro opcao
 cadeia nomes[40]
 real nota1[40],nota2[40]
-logico notasCadastradas[40]
+inteiro notasCadastradas[40]
 inteiro quantidade=0
 
 funcao cadastrar(){
@@ -14,7 +14,7 @@ funcao cadastrar(){
   escreva("Nome do aluno inválido! Digite o nome novamente!\n")}
   senao{
   nomes[quantidade]=nome
-  notasCadastradas[quantidade]=falso
+  notasCadastradas[quantidade]=0
   escreva("Aluno cadastrado com sucesso!\n")
   quantidade++  }
   }
@@ -32,7 +32,7 @@ escreva("Nota inválida! As notas devem estar entre 0 e 10.\n")}
 senao{
 nota1[posicao]=n1
 nota2[posicao]=n2
-notasCadastradas[posicao]=verdadeiro
+notasCadastradas[posicao]=1
 escreva("Notas cadastradas com sucesso!\n")}
 }
 funcao listarTurma(){
@@ -100,7 +100,7 @@ escreva("Digite o número do aluno desejado:\n")
 listarTurma()
 leia(aluno)
 se(aluno>=1 e aluno<=quantidade){
-se(notasCadastradas[aluno-1]==falso){
+se(notasCadastradas[aluno-1]==0){
 escreva("Esse aluno ainda não possui notas cadastradas no sistema!\n")}
 senao{
 media=calcularMedia(nota1[aluno-1],nota2[aluno-1])
@@ -125,7 +125,7 @@ senao{
 real soma=0,mediaGeral
 inteiro totalNotas=0
 para(inteiro i=0;i<quantidade;i++){
-se(notasCadastradas[i]==verdadeiro){
+se(notasCadastradas[i]==1){
 soma=soma+calcularMedia(nota1[i],nota2[i])
 totalNotas++
 }
@@ -149,7 +149,7 @@ leia(busca)
 resultado=buscarAluno(busca)
 se(resultado!=-1){
 escreva("Aluno encontrado: ",nomes[resultado])
-se(notasCadastradas[resultado]==verdadeiro){
+se(notasCadastradas[resultado]==1){
 escreva(" | Média: ",calcularMedia(nota1[resultado],nota2[resultado]),"\n")}
 senao{
 escreva(" | Média: Ainda não cadastrada\n")}
