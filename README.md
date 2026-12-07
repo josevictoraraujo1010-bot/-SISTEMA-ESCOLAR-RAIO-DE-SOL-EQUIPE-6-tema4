@@ -29,6 +29,43 @@ Depois de calcular a média, o sistema informa a situação de cada aluno:
 - Recuperação: média a partir de 4 e menor que 6.
 - Reprovado: média menor que 4.
 
+🧪 Casos de teste
+
+Foram definidos testes para verificar o funcionamento das principais opções do sistema.
+
+1. Cadastro de aluno
+
+- Ação: cadastrar um aluno informando seu nome.
+- Resultado esperado: o aluno deve ser cadastrado com sucesso.
+
+2. Cadastro de notas
+
+- Ação: informar duas notas válidas entre 0 e 10.
+- Resultado esperado: as notas devem ser registradas corretamente.
+
+3. Consulta de média individual
+
+- Ação: cadastrar um aluno com notas 8 e 6.
+- Resultado esperado: média 7 e situação aprovado.
+
+4. Validação de notas
+
+- Ação: tentar cadastrar uma nota menor que 0 ou maior que 10.
+- Resultado esperado: o sistema deve rejeitar a nota inválida.
+
+5. Busca de aluno
+
+- Ação: pesquisar um nome que não esteja cadastrado.
+- Resultado esperado: o sistema deve informar que o aluno não foi encontrado.
+
+👥 Integrantes e divisão das contribuições
+
+- João Pedro de Sousa Silva — Nº 17: planejamento do sistema e organização do menu principal.
+- Maira Pereira Barbosa — Nº 21: desenvolvimento do cadastro de alunos e organização dos vetores.
+- José Victor da Silva Araújo — Nº 19: organização do repositório no GitHub, publicação dos arquivos e documentação do projeto.
+- Walyson Mesquita Oliveira — Nº 39: desenvolvimento das regras do sistema, condicionais e validações.
+- Sarah de Lima Fernandes — Nº 37: testes do sistema, revisão do funcionamento e identificação de possíveis erros.
+
 🛠️ Ferramentas utilizadas
 
 Durante o desenvolvimento, foram utilizadas as seguintes ferramentas:
@@ -43,17 +80,9 @@ Durante o desenvolvimento, foram utilizadas as seguintes ferramentas:
 
 Para executar o sistema, é necessário abrir o repositório, acessar o arquivo do programa em Portugol e utilizar um ambiente compatível com a linguagem.
 
-👥 Integrantes da equipe
-
-- João Pedro de Sousa Silva — Nº 17
-- Maira Pereira Barbosa — Nº 21
-- José Victor da Silva Araújo — Nº 19
-- Walyson Mesquita Oliveira — Nº 39
-- Sarah de Lima Fernandes — Nº 37
-
 📁 Arquivo do projeto
 
-"Sistema escolar raio de sol.1.por"
+Sistema escolar raio de sol.1.por
 
 🔗 Repositório no GitHub
 
