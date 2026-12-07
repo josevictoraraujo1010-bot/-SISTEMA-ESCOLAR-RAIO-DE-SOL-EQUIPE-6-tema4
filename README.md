@@ -3,13 +3,13 @@
 
 Projeto desenvolvido pela Equipe 06 — Tema 04
 
-📚 Sobre o projeto
+ Sobre o projeto
 
 O Sistema Escolar Raio de Sol foi desenvolvido como um projeto de programação para ajudar no cadastro e na organização das informações dos alunos de uma turma.
 
 Com ele, é possível cadastrar até 40 alunos, adicionar suas notas, consultar as médias, verificar a situação de cada estudante e procurar alunos pelo nome.
 
-🚀 O que o sistema faz?
+ O que o sistema faz?
 
 O sistema possui um menu com algumas opções para facilitar o uso:
 
@@ -21,7 +21,7 @@ O sistema possui um menu com algumas opções para facilitar o uso:
 6. Buscar aluno: permite procurar um aluno pelo nome.
 7. Sair: encerra o programa.
 
-📊 Como funciona a situação dos alunos?
+ Como funciona a situação dos alunos?
 
 Depois de calcular a média, o sistema informa a situação de cada aluno:
 
@@ -29,7 +29,7 @@ Depois de calcular a média, o sistema informa a situação de cada aluno:
 - Recuperação: média a partir de 4 e menor que 6.
 - Reprovado: média menor que 4.
 
-🧪 Casos de teste
+ Casos de teste
 
 Foram definidos testes para verificar o funcionamento das principais opções do sistema.
 
@@ -76,7 +76,7 @@ Durante o desenvolvimento, foram utilizadas as seguintes ferramentas:
 - GitHub Codespaces;
 - Git e GitHub.
 
-▶️ Como executar o projeto
+ Como executar o projeto
 
 Para executar o sistema, é necessário abrir o repositório, acessar o arquivo do programa em Portugol e utilizar um ambiente compatível com a linguagem.
 
